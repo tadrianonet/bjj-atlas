@@ -1,0 +1,38 @@
+name: BJJ Atlas
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '19 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: atlas-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: atlas-v2-
+      - name: Atualizar calendários
+        run: python3 update.py
+      - uses: actions/cache/save@v4
+        with:
+          path: cache
+          key: atlas-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: site

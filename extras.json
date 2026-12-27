@@ -1,0 +1,79 @@
+[
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-02-07",
+    "cidade": "Buenos Aires",
+    "nome": "Torneo Apertura",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  },
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-02-14",
+    "cidade": "Berisso",
+    "nome": "AAJJB Campeonato Sin Kimono",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  },
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-02-20",
+    "cidade": "Villa Carlos Paz",
+    "nome": "AAJJB Open Gi & No-Gi",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  },
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-03-14",
+    "cidade": "Lanús",
+    "nome": "AAJJB Open Gi & No-Gi",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  },
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-03-21",
+    "cidade": "Quilmes",
+    "nome": "AAJJB Vortex No-Gi Series I",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  },
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-04-11",
+    "cidade": "Rosario",
+    "nome": "AAJJB Campeonato de Jiu-Jitsu",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  },
+  {
+    "pais": "AR",
+    "local": "Argentina",
+    "regiao": "América do Sul",
+    "tipo": "Evento",
+    "data": "2027-06-13",
+    "cidade": "Lomas de Zamora",
+    "nome": "AAJJB Open Gi & No-Gi",
+    "url": "https://centralbjj.com.ar/torneos-de-jiu-jitsu-2027",
+    "status": "Anunciado em agregador. Confirmar edital e categoria."
+  }
+]
